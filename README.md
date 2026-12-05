@@ -1,10 +1,6 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
 
----
 
 ## AIM
 
@@ -77,13 +73,15 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+<img width="545" height="226" alt="image" src="https://github.com/user-attachments/assets/c18017ce-8ab5-41fe-bdb7-412f3f4278b5" />
+
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="637" height="293" alt="image" src="https://github.com/user-attachments/assets/88b4298b-1fe8-4083-88e0-b0c656033ca7" />
+
 
 **Figure 4:** Proteus simulation – load regulation
 
